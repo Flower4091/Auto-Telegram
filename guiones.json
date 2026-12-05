@@ -1,0 +1,193 @@
+[
+ {
+  "fecha": "2026-12-06",
+  "titulo": "¿Por qué duele más después?",
+  "texto": "¿Por qué duele más después de entrenar? #fitness #entrenamiento",
+  "escenas": [
+   {
+    "titulo": "¿Por qué duele DESPUÉS?",
+    "voz": "¿Por qué a veces te duele más dos días después de entrenar que al día siguiente?"
+   },
+   {
+    "titulo": "NO es el ácido láctico",
+    "voz": "No es el ácido láctico. El cuerpo lo elimina poco después del ejercicio."
+   },
+   {
+    "titulo": "Microdaño en las fibras",
+    "voz": "Al entrenar, sobre todo al bajar el peso, las fibras sufren daños muy pequeños.",
+    "puntos": true
+   },
+   {
+    "titulo": "Pico: 24 a 72 horas",
+    "voz": "La inflamación y la reparación toman tiempo. Por eso el dolor suele ser mayor entre las veinticuatro y las setenta y dos horas.",
+    "puntos": true
+   },
+   {
+    "titulo": "Más dolor ≠ mejor",
+    "voz": "Más dolor no significa un mejor entrenamiento. Guarda este video para tu próximo día de piernas."
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-07",
+  "titulo": "¿Los abdominales queman la guata?",
+  "texto": "¿Los abdominales queman la guata? #fitness #entrenamiento",
+  "escenas": [
+   {
+    "titulo": "¿Adiós guata con abdominales?",
+    "voz": "¿Hacer cientos de abdominales elimina la grasa de la guata?"
+   },
+   {
+    "titulo": "Fortalecen el músculo",
+    "voz": "Los abdominales fortalecen el músculo que está debajo de la grasa."
+   },
+   {
+    "titulo": "No eliges de dónde",
+    "voz": "La mayoría de los estudios indica que no puedes elegir con certeza de dónde se pierde la grasa."
+   },
+   {
+    "titulo": "Mira el conjunto",
+    "voz": "Lo que más pesa es el balance entre lo que comes y lo que gastas, mantenido en el tiempo."
+   },
+   {
+    "titulo": "Hazlos igual",
+    "voz": "Haz abdominales para ganar fuerza, junto con el resto de tu entrenamiento."
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-08",
+  "titulo": "¿Sudar más quema más grasa?",
+  "texto": "¿Sudar más quema más grasa? #fitness #entrenamiento",
+  "escenas": [
+   {
+    "titulo": "¿Más sudor, menos grasa?",
+    "voz": "¿Terminar empapado significa que quemaste más grasa?"
+   },
+   {
+    "titulo": "Sudar enfría",
+    "voz": "El sudor sirve sobre todo para bajar la temperatura del cuerpo."
+   },
+   {
+    "titulo": "Depende de varios factores",
+    "voz": "Cuánto sudas depende del calor, la humedad, la ropa y de cada persona."
+   },
+   {
+    "titulo": "Es agua",
+    "voz": "El peso que baja justo después de sudar es principalmente agua, y se recupera al hidratarte."
+   },
+   {
+    "titulo": "Hidrátate",
+    "voz": "No uses el sudor para medir tu entrenamiento. Y toma agua."
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-09",
+  "titulo": "¿Estirar evita el dolor?",
+  "texto": "¿Estirar evita el dolor? #fitness #entrenamiento",
+  "escenas": [
+   {
+    "titulo": "¿Estirar evita el dolor?",
+    "voz": "¿Estirar antes o después de entrenar evita el dolor muscular de los días siguientes?"
+   },
+   {
+    "titulo": "Se ha estudiado",
+    "voz": "Una revisión Cochrane reunió ensayos sobre esta pregunta."
+   },
+   {
+    "titulo": "Efecto muy pequeño",
+    "voz": "Estirar no redujo de forma importante el dolor en adultos sanos."
+   },
+   {
+    "titulo": "Puede tener otros usos",
+    "voz": "Estirar puede servirte para trabajar tu flexibilidad."
+   },
+   {
+    "titulo": "Expectativas claras",
+    "voz": "Si te gusta estirar, hazlo. Solo no esperes que borre el dolor."
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-10",
+  "titulo": "¿Cuánto ejercicio a la semana?",
+  "texto": "¿Cuánto ejercicio a la semana? #fitness #entrenamiento",
+  "escenas": [
+   {
+    "titulo": "¿Cuánto es suficiente?",
+    "voz": "¿Cuánto ejercicio necesita un adulto a la semana?"
+   },
+   {
+    "titulo": "150 a 300 minutos",
+    "voz": "La Organización Mundial de la Salud recomienda entre ciento cincuenta y trescientos minutos de actividad moderada."
+   },
+   {
+    "titulo": "O vigorosa",
+    "voz": "También sirven entre setenta y cinco y ciento cincuenta minutos de actividad vigorosa."
+   },
+   {
+    "titulo": "Fuerza: 2 días",
+    "voz": "Además, ejercicios de fuerza al menos dos días a la semana."
+   },
+   {
+    "titulo": "Empieza de a poco",
+    "voz": "Si hoy no haces nada, algo es mejor que nada. Avanza de a poco."
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-11",
+  "titulo": "¿Las pesas te ponen enorme?",
+  "texto": "¿Las pesas te ponen enorme? #fitness #entrenamiento",
+  "escenas": [
+   {
+    "titulo": "¿Pesas = cuerpo enorme?",
+    "voz": "¿Si una mujer levanta pesas, se va a poner enorme de un día para otro?"
+   },
+   {
+    "titulo": "Es lento",
+    "voz": "Ganar mucho músculo es un proceso lento, que exige años de trabajo constante."
+   },
+   {
+    "titulo": "Menos testosterona",
+    "voz": "Las mujeres tienen en promedio mucha menos testosterona y suelen ganar menos masa muscular total que los hombres."
+   },
+   {
+    "titulo": "Sí ganas fuerza",
+    "voz": "El entrenamiento de fuerza mejora tu fuerza y ayuda a cuidar tus músculos y huesos."
+   },
+   {
+    "titulo": "Anímate",
+    "voz": "Aprende bien la técnica y sube el peso poco a poco."
+   }
+  ]
+ },
+ {
+  "fecha": "2026-12-12",
+  "titulo": "El sueño también entrena",
+  "texto": "El sueño también entrena #fitness #entrenamiento",
+  "escenas": [
+   {
+    "titulo": "¿Duermes lo suficiente?",
+    "voz": "Tu entrenamiento no termina cuando sales del gimnasio."
+   },
+   {
+    "titulo": "Recuperación",
+    "voz": "Mientras duermes, el cuerpo realiza parte importante de su recuperación."
+   },
+   {
+    "titulo": "7 horas o más",
+    "voz": "Para la mayoría de los adultos se recomiendan al menos siete horas por noche."
+   },
+   {
+    "titulo": "Se nota",
+    "voz": "Dormir poco puede afectar tu energía, tu concentración y tu rendimiento."
+   },
+   {
+    "titulo": "Prioriza",
+    "voz": "Cuida tu horario de sueño igual que cuidas tu rutina."
+   }
+  ]
+ }
+]
